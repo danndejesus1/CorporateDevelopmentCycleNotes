@@ -1,0 +1,51 @@
+Key Notes:
+
+
+Bugs:
+
+
+Logic/Operator Errors:
+
+C and D operators are swapped.
+
+C should be *
+
+D should be /
+
+
+__________________________________________________________________________________________________________________
+
+Exception Errors:
+These are adjustments that could be made instead of catching errors as exception handling are meant to handle unexpected errors rather than compensating for regular program logic/backend. Which in turn will result into better code quality and ease of debugging in the future
+
+
+
+(IDE Compatibility Bug) might cause errors if IDE expects any input after prompt
+
+ReadLine().ToUpper()[0]
+
+__________________________________________________________________________________________________________________
+
+(Divide by Zero Exception) Division Workaround: 
+
+case 'D':
+    if (b == 0)
+    {
+        Console.WriteLine("Error! Division by zero is not allowed.");
+        return 0;  // Return zero or some other appropriate value
+    }
+    result = a / b;
+    break;
+
+
+_________________________________________________________________________________________________________________
+
+Things to consider:
+
+Input sanitization for Operators (when entering other chars apart from A,B,C,D)
+
+
+Map symbols in results(display only) /include map operator symbols in the logic/method
+
+
+
